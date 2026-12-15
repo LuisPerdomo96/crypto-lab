@@ -1,0 +1,6 @@
+   cd C:\Users\USUARIO\Desktop\proyectoLuis\crypto-lab\backend
+      npm run dev
+
+
+   cd C:\Users\USUARIO\Desktop\proyectoLuis\crypto-lab\frontend
+      npm run dev

@@ -1,0 +1,29 @@
+{
+  "name": "crypto-lab-backend",
+  "version": "1.0.0",
+  "description": "Backend para laboratorio personal de trading",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@huggingface/inference": "^4.13.18",
+    "axios": "^1.16.1",
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.2",
+    "lightweight-charts": "^5.2.0",
+    "next": "^16.2.7",
+    "node-telegram-bot-api": "^0.67.0",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "ws": "^8.21.0"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.5.0",
+    "nodemon": "^3.1.14",
+    "postcss": "^8.5.15",
+    "tailwindcss": "^4.3.0"
+  }
+}
